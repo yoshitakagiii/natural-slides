@@ -24,6 +24,8 @@ Claudeのスライド型アーティファクトで作った場合、共有メ�
 
 ## 使い方
 
+手元のClaudeに設定を入れる前にまず1回試したい場合は、[ブラウザからnatural-slidesをそのまま試す](https://socialistic.ai/ja/skill/natural-slides-07ea0f?utm_source=github&utm_medium=readme&utm_campaign=20261213-static-page-skill-creators&utm_content=hyperlink)ページから、環境設定なしでそのままスライド作成を動かせる（Canvaや併用スキルがなくても単体で動作する）。
+
 Claude CodeやClaudeのスキル対応環境で、`skills/natural-slides/SKILL.md`を読み込める場所に置く。
 
 ### Claudeのチャット（claude.ai・デスクトップアプリ）で使う
